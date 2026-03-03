@@ -2,7 +2,7 @@ import styles from "./Footer.module.css";
 
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import isologo from "../assets/cs-isologo.png";
+import isologo from "../../assets/cs-isologo.png";
 
 export default function Footer() {
   const footerRef = useRef<HTMLElement>(null);
@@ -113,7 +113,6 @@ export default function Footer() {
 
       <div className={styles.footerBottom}>
         <p>© {currentYear} Costa Sana. Todos los derechos reservados.</p>
-        <p className={styles.hechoCon}>Hecho con 💚 y jengibre</p>
       </div>
     </footer>
   );

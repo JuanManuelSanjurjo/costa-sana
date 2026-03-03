@@ -1,5 +1,6 @@
 ---
 import fondo from '../assets/csfondo.png';
+import '../styles/globals.css';
 ---
 
 <!doctype html>
@@ -7,7 +8,7 @@ import fondo from '../assets/csfondo.png';
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/cs-isologo.png" />
     <meta name="description" content="Bebidas gasificadas naturales de jengibre. Sabores únicos y refrescantes." />
     <meta name="generator" content={Astro.generator} />
     <title>Costa Sana - Bebidas de Jengibre</title>
@@ -34,34 +35,7 @@ import fondo from '../assets/csfondo.png';
     <slot />
 
     <style>
-      :root {
-        --primary-ginger: #f59e0b;
-        --primary-dark: #d97706;
-        --secondary-green: #10b981;
-        --glass-bg: rgba(255, 255, 255, 0.1);
-        --glass-border: rgba(255, 255, 255, 0.2);
-        --glass-shadow: rgba(0, 0, 0, 0.1);
-        --text-light: #ffffff;
-        --text-dark: #1f2937;
-      }
 
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-
-      html {
-        scroll-behavior: smooth;
-      }
-
-      body {
-        font-family: 'Poppins', sans-serif;
-        min-height: 100vh;
-        overflow-x: hidden;
-        color: var(--text-light);
-        position: relative;
-      }
 
       /* Parallax Background */
       .parallax-bg {
@@ -83,8 +57,7 @@ import fondo from '../assets/csfondo.png';
 
       .overlay {
         position: absolute;
-        top: 0;
-        left: 0;
+        inset: 0;
         width: 100%;
         height: 100%;
         background: linear-gradient(

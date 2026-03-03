@@ -2,7 +2,8 @@ import styles from "./Navbar.module.css";
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import isologo from "../assets/cs-isologo.png";
+import isologo from "../../assets/cs-isologo.png";
+import logo from "../../assets/cs-logo-font.png";
 
 const navItems = [
   { id: "inicio", label: "Inicio" },
@@ -11,14 +12,11 @@ const navItems = [
 ];
 
 export default function Navbar() {
-  const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("inicio");
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-
       // Update active section based on scroll position
       const sections = navItems.map((item) => document.getElementById(item.id));
       const scrollPosition = window.scrollY + 100;
@@ -55,7 +53,7 @@ export default function Navbar() {
         initial={{ y: -100, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
-        className={`${styles.navbar} ${isScrolled ? styles.scrolled : ""}`}
+        className={styles.navbar}
       >
         <div className={styles.navbarContainer}>
           <motion.div
@@ -64,7 +62,6 @@ export default function Navbar() {
             whileTap={{ scale: 0.95 }}
           >
             <img src={isologo.src} alt="Costa Sana" />
-            <span>Costa Sana</span>
           </motion.div>
 
           {/* Desktop Menu */}

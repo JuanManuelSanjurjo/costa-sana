@@ -1,22 +1,16 @@
 import styles from "./WhatsAppButton.module.css";
-
+import phoneNumber from "../../data/data";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useState } from "react";
 
 export default function WhatsAppButton() {
   const [isHovered, setIsHovered] = useState(false);
-  const { scrollYProgress } = useScroll();
-  const scale = useTransform(scrollYProgress, [0, 0.2], [0, 1]);
 
-  const phoneNumber = "5491100000000"; // Reemplazar con el número real
-  const message = "Hola! Quiero realizar un pedido de Costa Sana";
+  const message = "Hola! Quiero hacer un pedido.";
 
   return (
     <>
       <motion.div
-        initial={{ scale: 0 }}
-        animate={{ scale: 1 }}
-        style={{ scale }}
         className={styles.whatsappContainer}
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
@@ -37,6 +31,7 @@ export default function WhatsAppButton() {
             initial={{ width: 0, opacity: 0 }}
             animate={{
               width: isHovered ? "auto" : 0,
+              paddingLeft: isHovered ? "10px" : 0,
               opacity: isHovered ? 1 : 0,
             }}
             transition={{ duration: 0.3 }}

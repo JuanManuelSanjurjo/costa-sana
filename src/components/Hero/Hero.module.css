@@ -3,13 +3,18 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 100px 20px 60px;
+  padding: 100px 100px 60px;
   position: relative;
   overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(245, 158, 11, 0.2), rgba(249, 115, 22, 0.2)),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.2)),
+    url("../../assets/csfeed1-extended.png");
+  background-size: cover;
+  background-position: center;
 }
-
 .heroContent {
-  max-width: 1200px;
+  /* max-width: 1400px; */
   width: 100%;
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -17,14 +22,10 @@
   align-items: center;
 }
 
-.heroBadge {
-  display: inline-block;
-  background: rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  padding: 8px 20px;
-  border-radius: 50px;
-  margin-bottom: 24px;
+.heroImage {
+  width: 90%;
+  height: 90%;
+  object-fit: cover;
 }
 
 .heroBadge span {
@@ -34,19 +35,13 @@
 }
 
 .heroTitle {
-  font-family: "Montserrat", sans-serif;
-  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  padding: 50px;
+  border-radius: 20px;
+  font-size: clamp(2.5rem, 5vw, 6rem);
   font-weight: 800;
   line-height: 1.1;
   margin-bottom: 24px;
-  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-}
-
-.gradientText {
-  background: linear-gradient(135deg, #f59e0b 0%, #f97316 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
 
 .heroSubtitle {
@@ -59,12 +54,15 @@
 
 .heroCta {
   display: flex;
+  width: 100%;
+  margin-block: 20px;
   gap: 16px;
   flex-wrap: wrap;
 }
 
 .btnPrimary,
 .btnSecondary {
+  flex-grow: 1;
   padding: 16px 32px;
   border-radius: 50px;
   font-family: "Poppins", sans-serif;
@@ -72,6 +70,7 @@
   font-weight: 600;
   cursor: pointer;
   display: flex;
+  justify-content: center;
   align-items: center;
   gap: 10px;
   transition: all 0.3s ease;
@@ -176,6 +175,20 @@
 @media (max-width: 480px) {
   .heroSection {
     padding: 80px 15px 40px;
+  }
+  .heroContent {
+    gap: 0px;
+  }
+  .heroTitle {
+    padding-top: 0;
+  }
+  .heroImage {
+    width: 50%;
+    height: 50%;
+  }
+  .heroSubtitle {
+    font-size: 0.8rem;
+    margin-bottom: 10px;
   }
 
   .btnPrimary,

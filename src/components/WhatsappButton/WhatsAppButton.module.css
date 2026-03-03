@@ -11,10 +11,10 @@
 .whatsappButton {
   display: flex;
   align-items: center;
-  gap: 10px;
+  justify-content: center;
   background: linear-gradient(135deg, #25d366, #128c7e);
   color: #ffffff;
-  padding: 16px 20px;
+  padding: 20px;
   border-radius: 50px;
   text-decoration: none;
   box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
@@ -28,9 +28,9 @@
 }
 
 .whatsappText {
-  font-family: "Poppins", sans-serif;
   font-weight: 600;
   font-size: 0.95rem;
+  padding-left: 10px;
 }
 
 .pulseRing {
@@ -61,7 +61,7 @@
   }
 
   .whatsappButton {
-    padding: 14px 18px;
+    padding: 18px;
   }
 
   .whatsappButton svg {
