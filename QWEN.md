@@ -24,13 +24,19 @@
 │   │   ├── cs-*.png          # Brand assets
 │   │   ├── jengibre-*.png    # Product images
 │   │   └── csfeed*.png       # Lifestyle/product photos
-│   ├── components/            # React components with framer-motion
+│   ├── components/            # React components with framer-motion + CSS Modules
 │   │   ├── Navbar.tsx        # Responsive navigation
+│   │   ├── Navbar.module.css # Navbar styles
 │   │   ├── Hero.tsx          # Hero section with parallax
+│   │   ├── Hero.module.css   # Hero styles
 │   │   ├── Nosotros.tsx      # About/storytelling section
+│   │   ├── Nosotros.module.css # Nosotros styles
 │   │   ├── Sabores.tsx       # Product flavors showcase
+│   │   ├── Sabores.module.css # Sabores styles
 │   │   ├── WhatsAppButton.tsx # Floating CTA button
-│   │   └── Footer.tsx        # Site footer
+│   │   ├── WhatsAppButton.module.css # WhatsApp button styles
+│   │   ├── Footer.tsx        # Site footer
+│   │   └── Footer.module.css # Footer styles
 │   ├── layouts/
 │   │   └── MainLayout.astro  # Main layout with parallax bg
 │   └── pages/
@@ -73,6 +79,13 @@
 
 - **Headings:** Montserrat (weights: 600, 700, 800)
 - **Body:** Poppins (weights: 300, 400, 500, 600)
+
+### Styling Approach
+
+- **CSS Modules:** All component styles use CSS Modules (`.module.css` files)
+- **Import Pattern:** `import styles from "./Component.module.css"`
+- **Usage:** Apply classes via `className={styles.className}`
+- **Global Styles:** MainLayout.astro contains global CSS variables and parallax background styles
 
 ## Sections
 
@@ -152,16 +165,27 @@ const y = useTransform(scrollYProgress, [0, 1], [0, 200]);
 ## Development Conventions
 
 ### Component Structure
-1. Import statements
+1. Import statements (including CSS Module: `import styles from "./Component.module.css"`)
 2. TypeScript interfaces/types
 3. Component logic
 4. JSX return with motion components
-5. Scoped `<style jsx>` at the end
+
+### CSS Modules Pattern
+Each component has a corresponding `.module.css` file:
+```tsx
+import styles from "./Component.module.css";
+
+// Usage in JSX
+<div className={styles.container}>
+  <button className={styles.button}>Click me</button>
+</div>
+```
 
 ### Naming Conventions
 - Components: PascalCase (e.g., `WhatsAppButton.tsx`)
+- CSS Modules: PascalCase (e.g., `WhatsAppButton.module.css`)
 - Assets: kebab-case (e.g., `jengibre-sin-fondo.png`)
-- CSS classes: kebab-case (e.g., `.hero-section`)
+- CSS classes in modules: camelCase (e.g., `.heroSection`, `.cardGlow`)
 
 ### Responsive Breakpoints
 ```css
