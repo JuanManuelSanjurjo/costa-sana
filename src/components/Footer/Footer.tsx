@@ -1,8 +1,7 @@
 import styles from "./Footer.module.css";
-
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import isologo from "../../assets/cs-isologo.png";
+import isologo from "../../assets/images/cs-isologo.webp";
 
 export default function Footer() {
   const footerRef = useRef<HTMLElement>(null);

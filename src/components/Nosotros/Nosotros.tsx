@@ -1,7 +1,7 @@
 import styles from "./Nosotros.module.css";
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import csfeed3 from "../../assets/csfeed3.png";
+import csfeed3 from "../../assets/images/csfeed3.webp";
 
 const features = [
   {
@@ -114,6 +114,7 @@ export default function Nosotros() {
             <img
               src={csfeed3.src}
               alt="Proceso artesanal"
+              loading="lazy"
               className={styles.nosotrosImage}
             />
           </motion.div>

@@ -3,10 +3,10 @@ import { motion, useInView, AnimatePresence } from "framer-motion";
 import { useRef, useState } from "react";
 import phoneNumber from "../../data/data";
 import SaborWhatsappBtn from "./SaborWhatsappBtn";
-import jengibreOriginal from "../../assets/jengibre-sin-fondo-original.png";
-import jengibreCola from "../../assets/jengibre-sin-fondo-cola.png";
-import jengibreRoots from "../../assets/jengibre-sin-fondo-roots.png";
-import jengibreClasica from "../../assets/jengibre-sin-fondo.png";
+import jengibreOriginal from "../../assets/images/jengibre-sin-fondo-original.webp";
+import jengibreCola from "../../assets/images/jengibre-sin-fondo-cola.webp";
+import jengibreRoots from "../../assets/images/jengibre-sin-fondo-roots.webp";
+import jengibreClasica from "../../assets/images/jengibre-sin-fondo.webp";
 
 const sabores = [
   {
@@ -132,7 +132,11 @@ export default function Sabores() {
                   }
                   transition={{ duration: 0.4 }}
                 >
-                  <img src={sabor.imagen.src} alt={sabor.nombre} />
+                  <img
+                    src={sabor.imagen.src}
+                    alt={sabor.nombre}
+                    loading="lazy"
+                  />
                 </motion.div>
 
                 <div className={styles.cardTag}>{sabor.tagline}</div>

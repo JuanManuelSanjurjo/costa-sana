@@ -1,8 +1,7 @@
 import styles from "./Hero.module.css";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
-import jengibreSinFondo from "../../assets/jengibre-sin-fondo.png";
-import isologo from "../../assets/cs-isologo.png";
+import isologo from "../../assets/images/cs-isologo.webp";
 
 export default function Hero() {
   const containerRef = useRef<HTMLDivElement>(null);

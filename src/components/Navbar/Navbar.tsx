@@ -2,8 +2,7 @@ import styles from "./Navbar.module.css";
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import isologo from "../../assets/cs-isologo.png";
-import logo from "../../assets/cs-logo-font.png";
+import isologo from "../../assets/images/cs-isologo.webp";
 
 const navItems = [
   { id: "inicio", label: "Inicio" },
