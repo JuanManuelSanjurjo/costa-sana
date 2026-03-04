@@ -13,6 +13,7 @@
   /* background-size: cover; */
   /* background-position: center; */
 }
+
 .heroBackground {
   position: absolute;
   inset: 0;
@@ -26,13 +27,15 @@
   width: 100%;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 60px;
+  gap: 50px;
   align-items: center;
+  justify-content: center;
 }
 
 .heroImage {
-  width: 80%;
-  height: 80%;
+  justify-self: center;
+  width: 70%;
+  height: 70%;
   object-fit: cover;
 }
 
@@ -45,7 +48,7 @@
 .heroTitle {
   padding: 50px;
   border-radius: 20px;
-  font-size: clamp(2.5rem, 5vw, 6rem);
+  font-size: clamp(2.5rem, 5.5vw, 8rem);
   font-weight: 800;
   line-height: 1.1;
   margin-bottom: 24px;
