@@ -33,7 +33,6 @@
 }
 
 .logo span {
-  font-family: "Montserrat", sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
   color: #ffffff;
@@ -51,7 +50,6 @@
   background: transparent;
   border: none;
   color: #ffffff;
-  font-family: "Poppins", sans-serif;
   font-size: 1rem;
   font-weight: 500;
   cursor: pointer;
@@ -145,7 +143,6 @@
 .mobileNavLink {
   background: transparent;
   border: none;
-  font-family: "Poppins", sans-serif;
   font-size: 1.5rem;
   font-weight: 600;
   color: #1f2937;

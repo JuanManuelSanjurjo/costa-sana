@@ -33,7 +33,6 @@
 }
 
 .sectionTitle {
-  font-family: "Montserrat", sans-serif;
   font-size: clamp(2.5rem, 4vw, 3rem);
   font-weight: 700;
   line-height: 1.2;
@@ -111,7 +110,6 @@
 }
 
 .featureCard h3 {
-  font-family: "Montserrat", sans-serif;
   font-size: 1.1rem;
   font-weight: 600;
   color: #ffffff;
@@ -144,7 +142,6 @@
 }
 
 .statNumber {
-  font-family: "Montserrat", sans-serif;
   font-size: 2rem;
   font-weight: 800;
   background: linear-gradient(135deg, #f59e0b, #f97316);

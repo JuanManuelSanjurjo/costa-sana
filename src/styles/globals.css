@@ -9,6 +9,12 @@
   --text-dark: #1f2937;
 }
 
+@font-face {
+  font-family: "Montserrat";
+  src: url("/fonts/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 800;
+}
+
 *,
 *::before,
 *::after {
@@ -23,7 +29,7 @@ body {
 
 body {
   scroll-behavior: smooth;
-  font-family: "Poppins", sans-serif;
+  font-family: "Montserrat", sans-serif;
   min-height: 100vh;
   color: var(--text-light);
   position: relative;

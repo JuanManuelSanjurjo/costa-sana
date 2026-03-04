@@ -2,6 +2,7 @@ import styles from "./Hero.module.css";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import isologo from "../../assets/images/cs-isologo.webp";
+import heroBg from "../../assets/images/csfeed1-extended.webp";
 
 export default function Hero() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -17,6 +18,15 @@ export default function Hero() {
 
   return (
     <section id="inicio" ref={containerRef} className={styles.heroSection}>
+      {/* 🔥 IMAGEN LCP */}
+      <img
+        src={heroBg.src}
+        alt="Bebidas artesanales de jengibre Costa Sana"
+        className={styles.heroBackground}
+        fetchPriority="high"
+        loading="eager"
+        decoding="async"
+      />
       <motion.div className={styles.heroContent} style={{ y, opacity, scale }}>
         <motion.div
           initial={{ opacity: 0, y: 50 }}
